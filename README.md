@@ -8,9 +8,9 @@
 
 Talk instead of typing, in any app on your Mac.
 
-[![Website](https://img.shields.io/badge/website-sythro.com-black)](https://sythro.com)
-[![macOS](https://img.shields.io/badge/macOS-15.0+-brightgreen)](#download)
-[![Docs](https://img.shields.io/badge/docs-sythro.com%2Fdocs-blue)](https://sythro.com/docs)
+[![Website](docs/badge-website.svg)](https://sythro.com)
+[![macOS](docs/badge-macos.svg)](#download)
+[![Docs](docs/badge-docs.svg)](https://sythro.com/docs)
 
 [Download for Mac](https://github.com/0aicoder0/sythro/releases/latest/download/Sythro.dmg) · [Website](https://sythro.com) · [Release notes](https://sythro.com/release-notes) · [Privacy](https://sythro.com/privacy)
 
