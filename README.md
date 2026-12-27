@@ -6,9 +6,13 @@
 
 **Hold a key. Speak. It’s typed.**
 
-Turn your voice into clean text, anywhere you can type on your Mac.
+Talk instead of typing, in any app on your Mac.
 
-[![macOS 15+](https://img.shields.io/badge/macOS-15%2B-black?logo=apple&logoColor=white)](#requirements) [![Apple silicon](https://img.shields.io/badge/Apple%20silicon-on--device%20models-black)](#requirements) [![Release](https://img.shields.io/badge/release-1.4.0%20build%2016-black)](https://github.com/0aicoder0/sythro/releases/tag/v1.4.0-build16)
+[![Website](https://img.shields.io/badge/website-sythro.com-black)](https://sythro.com)
+[![macOS](https://img.shields.io/badge/macOS-15.0+-brightgreen)](#download)
+[![Docs](https://img.shields.io/badge/docs-sythro.com%2Fdocs-blue)](https://sythro.com/docs)
+
+[Download for Mac](https://github.com/0aicoder0/sythro/releases/latest/download/Sythro.dmg) · [Website](https://sythro.com) · [Release notes](https://sythro.com/release-notes) · [Privacy](https://sythro.com/privacy)
 
 </div>
 
@@ -18,127 +22,176 @@ Sythro is voice-to-text for macOS. Hold `fn`, speak naturally, and let go. Your
 words are typed where your cursor is: Messages, Mail, Slack, Notes, your code
 editor, your terminal, anywhere.
 
-Run everything on your Mac with Whisper and Parakeet, or bring your own keys for
-Gemini, ElevenLabs, OpenAI, Anthropic, and xAI. No account, no subscription, no
-Sythro servers in between.
+Everything can run on your Mac, with nothing sent anywhere. If you prefer cloud
+models, bring your own API key and your audio goes straight from your Mac to
+the provider you chose. There is no account, no subscription and no Sythro
+server in between. Every feature is free.
 
 ## Download
 
-| Platform | Link |
+| | |
 | --- | --- |
-| **macOS (Apple silicon)** | [Download for Mac](https://github.com/0aicoder0/sythro/releases/latest/download/Sythro.dmg) |
-| **macOS (Intel)** | [Download for Mac](https://github.com/0aicoder0/sythro/releases/latest/download/Sythro.dmg), cloud models only |
-| **Release notes** | [What’s new](https://github.com/0aicoder0/sythro/releases/latest) |
+| **macOS 15 or later** | [Download for Mac](https://github.com/0aicoder0/sythro/releases/latest/download/Sythro.dmg) |
+| **Release notes** | [What’s new](https://sythro.com/release-notes) |
 | **All versions** | [Releases](https://github.com/0aicoder0/sythro/releases) |
 
-One download, no account. Signed and notarized for macOS 15 or later.
-Currently a private release for people with repository access; public
-downloads are coming.
+Free, with no account. Notarized by Apple. New versions install themselves when
+you quit Sythro.
 
 ## How it works
 
-1. **Hold `fn`.** Recording starts from any app. A small pill shows you it’s listening.
-2. **Speak naturally.** Pauses, filler words, and self-corrections are fine.
-3. **Let go.** Sythro transcribes, cleans up the text for your mode, and types it in.
+1. **Hold `fn`.** Recording starts from any app. A small pill shows it is listening.
+2. **Speak naturally.** Pauses, filler words and self-corrections are fine.
+3. **Let go.** Sythro transcribes, cleans up the text for your mode and types it in.
 
 No app switching, no copy and paste.
 
 ## Features
 
-### On-device transcription
+### Models on your Mac
 
-Download a Voice model once and dictate offline. Audio never leaves your Mac.
+These run on your Mac and keep working offline once downloaded. Setup picks one
+that fits your Mac and your language.
 
-| Model | Languages | Size | Best for |
-| --- | --- | --- | --- |
-| Parakeet (English) | English | 464 MB | Fastest English dictation |
-| Parakeet (Multilingual) | 25 European | 483 MB | Fastest in European languages |
-| Parakeet (Japanese) | Japanese | 619 MB | Japanese, original wording kept |
-| Whisper Large v3 Turbo | 99 | 1.6 GB | Best balance of speed and accuracy |
-| Whisper Large v3 | 99 | 3.1 GB | Most accurate |
-| Whisper Large v3 Turbo (Chinese) | Chinese | 1.6 GB | Chinese, fine-tuned by BELLE |
-| Whisper Tiny, Base, Small, Medium | 99 or English | 77 MB – 1.5 GB | Lighter Macs and quick notes |
-
-### Cloud transcription
-
-Use your own API key. Audio goes straight from your Mac to the provider.
-
-| Provider | Model |
-| --- | --- |
-| Google | Gemini |
-| ElevenLabs | Scribe v2 |
-
-### Smart cleanup
-
-After transcription, a language model can fix punctuation, drop filler words,
-and format the text for where it’s going. An email reads like an email; a
-message stays short and casual.
-
-| | On your Mac | Cloud, with your key |
+| Voice model | Languages | Download |
 | --- | --- | --- |
-| **Processing** | Filler cleaner, Ministral 3 8B, Llama 3.2 3B | Gemini, OpenAI, Anthropic, xAI |
+| Cohere Transcribe 2 | 14 | 1.7 GB |
+| Cohere Transcribe 2 Nano | 14 | 652 MB |
+| Parakeet (English) | English | 464 MB |
+| Parakeet (Multilingual) | 25 European | 483 MB |
+| Qwen3-ASR 1.7B | 30 | 1.6 GB |
+| Whisper Large v3 Turbo | 99 | 1.6 GB |
 
-The filler cleaner needs no model. Ministral 3 8B needs 16 GB of memory and a
-5.6 GB download.
+The Filler cleaner and small language models from Mistral, Qwen and Meta tidy up
+the text, also on your Mac.
 
-### Modes
+### Cloud models, with your own key
 
-Each mode keeps its own Voice model, Processing model, and vocabulary settings.
-
-| Mode | What it does |
+| | Providers |
 | --- | --- |
-| **Voice to Text** | What you said, cleaned up |
-| **Message** | Short and casual, one paragraph, no greeting |
-| **Email** | Full sentences and paragraphs, keeps your greeting and sign-off |
-| **Note** | Bullet points for lists, short paragraphs otherwise |
-| **Custom** | Your own instructions: tickets, prompts, meeting notes, anything |
+| **Voice** | Deepgram, ElevenLabs, Gemini, Groq, OpenAI, xAI |
+| **Processing** | Anthropic, Gemini, OpenAI, xAI |
 
-### Automatic activation
+A voice model turns speech into text. A processing model is optional and cleans
+it up. You pay the provider directly, and a mode set to an on-device model never
+switches to a cloud provider on its own.
 
-Assign a mode to an app or a website. Put Email on Mail and Message on Slack,
-and Sythro switches for you.
+### Super mode
 
-### Push to talk or hands-free
+Select some text, hold your key and say what to change, like “make this
+shorter”. With nothing selected, Super fits what you say to the app you are in.
 
-| Action | Shortcut |
+### Built-in modes
+
+| Mode | What you get |
 | --- | --- |
-| Dictate | Hold `fn`, release to finish |
-| Hands-free | Hold `fn`, tap `Space`, release; tap `fn` to finish |
-| Cancel | `Esc` |
+| **Voice to Text** | What you said, with no style rules |
+| **Super** | Edits selected text and adapts to the app |
+| **Message** | One short paragraph for chats, no greeting |
+| **Email** | Full sentences and paragraphs, with the greeting you spoke |
+| **Note** | Bullet points when you list things, short paragraphs when you don’t |
+| **Meeting** | Minutes from a recording |
+| **Your own** | Write the instructions yourself |
 
-Change the shortcut in **Settings → General**.
+Email, Note and Super write in their style with the processing model you pick
+for them, on your Mac or with your own key. Without one they keep your words and
+take out the fillers.
 
-### Custom vocabulary
+A mode can switch on by itself for an app or a website, and each one can have
+its own shortcut.
 
-Add names, jargon, and product terms once. Replace phrases automatically, and
-expand spoken triggers into saved snippets.
+### Undo, original text and redo
+
+Changed your mind? Undo Last Dictation removes what Sythro typed. Paste
+Original Text swaps the cleaned-up text for exactly what you said. Redo As
+runs the same recording again with another mode or model, without speaking
+again.
+
+### Meetings
+
+Record a call or an in-person meeting and get a transcript and a summary, with
+speakers told apart if you turn on Identify speakers. Sythro notices calls in
+Zoom, Google Meet, Microsoft Teams, Slack, FaceTime, Webex, Discord and
+WhatsApp, can show your next calendar meeting in the menu bar, and never joins
+as a bot. Meetings can run four hours and follow the same privacy rules as
+dictation.
+
+### Vocabulary and snippets
+
+Add names, product terms and abbreviations just once. Most voice and processing
+models use them as hints. Replacements fix words Sythro keeps mishearing.
+Snippets expand a short phrase into text you use often.
+
+### Languages
+
+Whisper covers 99 languages, and some Whisper models can turn what you say into
+English. Leave a mode on Automatic, or set the language you always use.
+
+### Files
+
+Drop an audio or video file up to four hours long into Sythro and get a transcript.
 
 ### History
 
-Every dictation is saved with its audio, so you can copy it again or retry a
-recording that went wrong. You choose how long recordings are kept.
+Every dictation is kept on your Mac with its recording, so nothing is lost if
+a paste misses. Choose how long audio is kept, keep transcripts only, or keep
+no history at all.
+
+### Coming from another app
+
+Import your words and past dictations from Wispr Flow, Aqua Voice, Typeless
+and Willow Voice.
+
+### Push to talk or hands-free
+
+Hold your key to talk. To keep talking hands-free, hold it and tap Space, then
+tap the key once to stop. Choose a pill, a wider
+recording window, or nothing on screen at all.
+
+### For people who code
+
+Dictate prompts, commit messages and bug reports into Cursor, Claude Code, Codex
+or any terminal. If you allow it, those agents can also read your meetings,
+through a read-only helper on your Mac.
 
 ### Private by design
 
-No analytics, no telemetry, no Sythro backend. API keys live in the macOS
-Keychain. With local models selected, nothing leaves your Mac, and Sythro never
-switches to the cloud on its own. 
+Pick models that run on your Mac and your dictation never leaves it. The app has
+no analytics, no telemetry and no automatic crash reporting. You can check this
+yourself with any network monitor.
+
+## Documentation
+
+Full docs at [sythro.com/docs](https://sythro.com/docs): setup, modes, models,
+meetings and troubleshooting.
+
+## Links
+
+- [Documentation](https://sythro.com/docs)
+- [Release notes](https://sythro.com/release-notes)
+- [All versions](https://github.com/0aicoder0/sythro/releases)
+- [Email](mailto:support@sythro.com)
 
 ## Requirements
 
-| | Minimum |
-| --- | --- |
-| **macOS** | 15 or later |
-| **On-device models** | Apple silicon |
-| **Cloud models** | Any Mac, plus an API key and an internet connection |
+- macOS 15 or later.
+- Apple silicon for on-device models. Intel Macs can use cloud models.
+- Microphone and Accessibility permission, which Sythro asks for on first run.
 
 ## Support
 
-Questions, problems, or ideas: [hi@sythro.com](mailto:hi@sythro.com).
+Email [support@sythro.com](mailto:support@sythro.com), or choose **Help › Report an Issue**
+at the top of the screen while Sythro is open.
 
 ## Acknowledgments
 
-Sythro is built on [OpenAI Whisper](https://github.com/openai/whisper),
-[NVIDIA Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2),
-[MLX](https://github.com/ml-explore/mlx-swift), and models from Google,
-ElevenLabs, OpenAI, Anthropic, xAI, Mistral, and others. Full credits ship inside the app.
+Sythro is built on OpenAI Whisper (through Argmax WhisperKit), NVIDIA Parakeet
+(through FluidAudio), Cohere Transcribe, Qwen3-ASR, Apple MLX, WebRTC audio
+processing and Sparkle. On your Mac it cleans up text with models from Mistral,
+Qwen and Meta (built with Llama), and it works with cloud models from Anthropic,
+Deepgram, ElevenLabs, Google, Groq, OpenAI and xAI. Their notices are included
+in the app.
+
+## Legal
+
+[Privacy Policy](https://sythro.com/privacy) · [Terms of Service](https://sythro.com/terms)
