@@ -14,6 +14,8 @@ Talk instead of typing, in any app on your Mac.
 
 [Download for Mac](https://github.com/0aicoder0/sythro/releases/latest/download/Sythro.dmg) · [Website](https://sythro.com) · [Release notes](https://sythro.com/release-notes) · [Privacy](https://sythro.com/privacy)
 
+<img src="docs/sythro-modes.png" width="760" alt="Sythro’s Modes page: Voice to Text, Message, Email, Note, Meeting and Super, all running on this Mac">
+
 </div>
 
 ---
